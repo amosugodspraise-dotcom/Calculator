@@ -4,7 +4,7 @@ A simple and interactive calculator built with HTML, CSS, and JavaScript. This p
 
 ## 🚀 Live Demo
 
-[Click here to use the Calculator]((https://amosugodspraise-dotcom.github.io/Calculator/))
+[Click here to use the Calculator]([(https://amosugodspraise-dotcom.github.io/Calculator/)])
 
 ## 🛠️ Technologies Used
 
